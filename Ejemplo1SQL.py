@@ -1,5 +1,7 @@
 import mysql.connector
 
+import utils.transport
+import utils.session
 conexion1=mysql.connector.connect(host="localhost", user="root", passwd="")
 cursor1=conexion1.cursor()
 cursor1.execute("show databases")
